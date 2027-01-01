@@ -11,8 +11,8 @@ on:
   workflow_dispatch: # Allows manual triggering from github UI
 
 env:
-  NOOBS_URL: https://github.com/sepdotgg/noobs/releases/download/linux-010660e/noobs-0.0.210.tgz
-  NOOBS_SHA256: 172041846e1c003181daa5e85ac720962795762b7c041e3f4bff93f34bb88ea3
+  NOOBS_URL: https://github.com/sepdotgg/noobs/releases/download/windows-ci-66e2599/noobs-0.0.210.tgz
+  NOOBS_SHA256: d6b5d6c9f91e187fe607dd1a9808dd64ef374de5a37dd0b8dc7fe5ca958e1ddc
 
 jobs:
   build:
